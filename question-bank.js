@@ -159,3 +159,4 @@ const all=Object.values(subjects).flatMap(s=>Object.values(s.branches).flat());
 for(const [id,list] of Object.entries(banks.Maths).concat(Object.entries(banks.Science))){const skill=all.find(x=>x.id===id);if(!skill)throw Error("Missing topic "+id);skill.qs.push(...list);}
 window.REVISION_QUESTION_BANK_COUNTS=counts;
 })();
+if (typeof renderDashboard === 'function') renderDashboard();
