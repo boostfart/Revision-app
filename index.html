@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Revision Quest — Skill Tree</title>
+<style>
+:root{--bg:#0b1020;--panel:#141d32;--panel2:#1b2942;--line:#35445f;--text:#edf3ff;--muted:#a9b7ce;--green:#36c98a;--amber:#f3b84b;--red:#f06a73;--grey:#78869d;--blue:#75a8ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at top,#172541,#0b1020 55%);color:var(--text);font:15px/1.5 system-ui,Segoe UI,Arial}
+header{padding:22px max(18px,calc((100vw - 1100px)/2));border-bottom:1px solid #26334b;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+h1{font-size:22px;margin:0}h2{font-size:20px;margin:0 0 10px}h3{margin:0 0 8px;font-size:17px}.muted{color:var(--muted)}.wrap{max-width:1100px;margin:auto;padding:22px 18px}
+button{border:0;border-radius:10px;background:var(--blue);color:#071225;font-weight:700;padding:10px 15px;cursor:pointer}button.secondary{background:#2a3954;color:var(--text)}button:disabled{opacity:.4;cursor:not-allowed}
+.subjects{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px;margin:18px 0}
+.subject{background:var(--panel);border:1px solid var(--line);padding:16px;border-radius:14px;text-align:left;color:var(--text);min-height:86px}.subject:hover,.node:hover{border-color:var(--blue);transform:translateY(-1px)}
+.panel{background:linear-gradient(145deg,var(--panel),#111a2d);border:1px solid var(--line);border-radius:16px;padding:18px;margin:14px 0}
+.topline{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+.legend{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--muted)}.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}
+.tree{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin-top:18px}
+.branch{border:1px solid #33435f;background:#101a2d;border-radius:14px;padding:13px;position:relative}
+.branch:before{content:"";position:absolute;top:-17px;left:50%;height:16px;border-left:2px solid #465a7b}
+.branch h3{text-align:center;color:#c9d9f5}
+.node{width:100%;text-align:left;margin:6px 0;background:#1c2b45;color:var(--text);border:1px solid #40516d;border-left:5px solid var(--grey);padding:10px;border-radius:10px;transition:.15s}
+.node.green{border-left-color:var(--green)}.node.amber{border-left-color:var(--amber)}.node.red{border-left-color:var(--red)}.node.locked{opacity:.42}
+.node small{display:block;color:var(--muted);font-weight:400;margin-top:3px}
+#workspace{display:none}.progress{height:8px;background:#293750;border-radius:20px;overflow:hidden;margin:10px 0}.progress span{display:block;height:100%;background:var(--green);width:0}
+.option{display:block;width:100%;text-align:left;margin:8px 0;background:#22324e;color:var(--text);border:1px solid #435675;font-weight:500}
+.option.selected{border-color:var(--blue);background:#2c4164}.option.correct{border-color:var(--green)}.option.wrong{border-color:var(--red)}
+.feedback{padding:12px;border-radius:10px;background:#202e47;margin:12px 0}
+.hidden{display:none!important}.pill{padding:4px 9px;border-radius:20px;background:#293a56;color:#cbd8ed;font-size:12px}
+.lesson-step{padding:14px;background:#1b2a43;border-radius:12px;margin:12px 0}
+footer{padding:20px;text-align:center;color:var(--muted);font-size:12px}
+@media(max-width:600px){header{padding:16px}.wrap{padding:16px 12px}.tree{grid-template-columns:1fr}.panel{padding:14px}}
+</style></head>
+<body>
+<header><div><h1>🌳 Revision Quest</h1><div class="muted">Build knowledge. Unlock the next branch.</div></div><button class="secondary" onclick="resetView()">Dashboard</button></header>
+<main class="wrap">
+<section id="dashboard"><div class="topline"><div><h2>Your subjects</h2><div class="muted">Choose a subject to open its skill tree.</div></div><span class="pill" id="overall">0 skills mastered</span></div><div class="subjects" id="subjects"></div>
+<div class="panel"><h3>How mastery works</h3><div class="legend"><span><i class="dot" style="background:var(--green)"></i>Mastered</span><span><i class="dot" style="background:var(--amber)"></i>Review</span><span><i class="dot" style="background:var(--red)"></i>Needs teaching</span><span><i class="dot" style="background:var(--grey)"></i>Not tested / locked</span></div><p class="muted">A topic starts with a diagnostic quiz. Your result decides whether you unlock the next skill, review mistakes, or complete a lesson first.</p></div></section>
+<section id="treeScreen" class="hidden"><div class="topline"><div><button class="secondary" onclick="resetView()">← Subjects</button><h2 id="subjectTitle" style="margin-top:12px"></h2><div class="muted" id="subjectDesc"></div></div><span class="pill" id="subjectProgress"></span></div><div class="panel"><div class="legend"><span><i class="dot" style="background:var(--green)"></i>Mastered</span><span><i class="dot" style="background:var(--amber)"></i>Review</span><span><i class="dot" style="background:var(--red)"></i>Lesson required</span><span><i class="dot" style="background:var(--grey)"></i>Untested / locked</span></div><div class="tree" id="tree"></div></div></section>
+<section id="workspace" class="panel"><div class="topline"><div><span class="pill" id="modeLabel">Diagnostic</span><h2 id="workTitle" style="margin-top:8px"></h2></div><button class="secondary" onclick="backToTree()">Back to tree</button></div><div class="progress"><span id="bar"></span></div><div id="workBody"></div></section>
+</main><footer>Prototype v2 · Progress is saved in this browser on this device.</footer>
+<script>
+const subjects={
+"Maths":{desc:"A branching path from number foundations to harder methods.",branches:{"Number foundations":[
+{id:"add1",name:"Single-digit addition",desc:"Add numbers within 10.",qs:[
+["4 + 3 = ?",["6","7","8","9"],1,"Count on three from four: 5, 6, 7."],
+["2 + 5 = ?",["6","7","8","9"],1,"2 plus 5 is 7."],
+["6 + 1 = ?",["6","7","8","9"],1,"One more than 6 is 7."],
+["3 + 3 = ?",["5","6","7","8"],1,"Three and three make six."],
+["8 + 1 = ?",["8","9","10","7"],1,"One more than 8 is 9."],
+["5 + 2 = ?",["6","7","8","9"],1,"Five plus two is seven."],
+["1 + 6 = ?",["6","7","8","9"],2,"One plus six is seven."],
+["4 + 4 = ?",["7","8","9","10"],1,"Four plus four is eight."],
+["2 + 6 = ?",["7","8","9","10"],1,"Two plus six is eight."],
+["7 + 2 = ?",["8","9","10","11"],1,"Seven plus two is nine."]]},
+{id:"add2",name:"Two-digit addition",desc:"Add two-digit numbers without carrying.",qs:[] ,requires:"add1"},
+{id:"addcarry",name:"Addition with carrying",desc:"Exchange ten ones for one ten.",qs:[],requires:"add2"},
+{id:"subtract",name:"Subtraction",desc:"Find the difference between numbers.",qs:[] ,requires:"add1"},
+{id:"multiply",name:"Multiplication",desc:"Use groups and times tables.",qs:[],requires:"add1"}],
+"Fractions & measures":[{id:"fractions",name:"Fractions",desc:"Understand parts of a whole.",qs:[],requires:"add2"},{id:"percent",name:"Percentages",desc:"Understand percentages as parts per hundred.",qs:[],requires:"fractions"}],
+"Algebra & geometry":[{id:"algebra",name:"Algebra basics",desc:"Use letters to represent values.",qs:[],requires:"multiply"},{id:"circles",name:"Area of circles",desc:"Use πr² to calculate area.",qs:[],requires:"fractions"}]}},
+"Science":{desc:"Three main limbs: Biology, Chemistry and Physics.",branches:{"Biology":[{id:"cells",name:"Animal and plant cells",desc:"Identify cell structures.",qs:[["Which part controls cell activities?",["Cell wall","Nucleus","Cytoplasm","Vacuole"],1,"The nucleus contains genetic material and controls cell activities."],["Which structure is found in plant cells but not animal cells?",["Chloroplast","Cell membrane","Cytoplasm","Nucleus"],0,"Plant cells have chloroplasts for photosynthesis."],["What does the cell membrane do?",["Controls what enters and leaves","Stores water","Makes proteins","Releases energy"],0,"The membrane controls movement into and out of the cell."]]} ,{id:"organisation",name:"Cell organisation",desc:"Cells form tissues, organs and systems.",qs:[],requires:"cells"}],"Chemistry":[{id:"atoms",name:"Atoms and elements",desc:"Describe atoms and the periodic table.",qs:[["What is an element?",["A substance made of one type of atom","Two compounds mixed","A type of cell","A state of matter"],0,"An element contains only one type of atom."]]}, {id:"reactions",name:"Chemical reactions",desc:"Understand reactants and products.",qs:[],requires:"atoms"}],"Physics":[{id:"forces",name:"Forces",desc:"Describe pushes, pulls and interactions.",qs:[["What is the unit of force?",["Joule","Watt","Newton","Metre"],2,"Force is measured in newtons (N)."]]},{id:"energy",name:"Energy",desc:"Track energy stores and transfers.",qs:[],requires:"forces"}]}},
+"English":{desc:"Develop reading, analysis and writing skills.",branches:{"Reading":[{id:"inference",name:"Inference",desc:"Use evidence to infer meaning.",qs:[]},{id:"language",name:"Language analysis",desc:"Explain the effect of word choices.",qs:[],requires:"inference"}],"Writing":[{id:"paragraph",name:"Paragraph structure",desc:"Build clear, developed paragraphs.",qs:[]},{id:"persuade",name:"Persuasive writing",desc:"Use techniques to influence readers.",qs:[],requires:"paragraph"}]}},
+"History":{desc:"Build knowledge through causes, events and consequences.",branches:{"First World War":[{id:"causesww1",name:"Causes of WW1",desc:"Understand long- and short-term causes.",qs:[]},{id:"trenches",name:"Trench warfare",desc:"Explain conditions and stalemate.",qs:[],requires:"causesww1"},{id:"versailles",name:"Treaty of Versailles",desc:"Explain the terms and consequences.",qs:[],requires:"trenches"}]}},
+"Geography":{desc:"Connect physical and human geography.",branches:{"Urbanisation":[{id:"urban",name:"Urbanisation",desc:"Explain why towns and cities grow.",qs:[]},{id:"megacities",name:"Megacities",desc:"Understand megacities and their challenges.",qs:[],requires:"urban"}],"Development":[{id:"development",name:"Development indicators",desc:"Compare levels of development.",qs:[]},{id:"gap",name:"Development gap",desc:"Explain causes of uneven development.",qs:[],requires:"development"}]}}
+};
+["ICT","French","Music","Drama","Art","DT","PE","RE"].forEach(s=>subjects[s]={desc:"Add your class topics as you build your revision tree.",branches:{"Core skills":[{id:s.toLowerCase()+"1",name:"Topic 1",desc:"Starter skill — customise this topic.",qs:[]},{id:s.toLowerCase()+"2",name:"Topic 2",desc:"Next step in this subject.",qs:[],requires:s.toLowerCase()+"1"}]}});
+const state=JSON.parse(localStorage.getItem("rq-v2")||'{"scores":{},"unlocked":{}}');let currentSubject="",currentSkill=null,mode="quiz",questions=[],answers=[],qIndex=0,lessonIndex=0,reviewIds=[],lastMissed=[];
+function save(){localStorage.setItem("rq-v2",JSON.stringify(state))}
+function allSkills(){return Object.values(subjects).flatMap(s=>Object.values(s.branches).flat())}
+function isUnlocked(skill){return !skill.requires||state.unlocked[skill.requires]||state.scores[skill.requires]>=90}
+function status(skill){let sc=state.scores[skill.id];if(sc===undefined)return isUnlocked(skill)?"untested":"locked";return sc>=90?"green":sc>=60?"amber":"red"}
+function renderDashboard(){document.getElementById("subjects").innerHTML=Object.entries(subjects).map(([s,d])=>`<button class="subject" onclick="openSubject('${s}')"><b>${s}</b><div class="muted">${Object.values(d.branches).flat().length} starter skills</div></button>`).join("");let mastered=allSkills().filter(x=>state.scores[x.id]>=90).length;document.getElementById("overall").textContent=mastered+" skills mastered"}
+function openSubject(s){currentSubject=s;document.getElementById("dashboard").classList.add("hidden");document.getElementById("treeScreen").classList.remove("hidden");document.getElementById("workspace").style.display="none";document.getElementById("subjectTitle").textContent=s+" skill tree";document.getElementById("subjectDesc").textContent=subjects[s].desc;renderTree()}
+function renderTree(){let data=subjects[currentSubject],all=Object.values(data.branches).flat(),done=all.filter(x=>state.scores[x.id]>=90).length;document.getElementById("subjectProgress").textContent=done+"/"+all.length+" mastered";document.getElementById("tree").innerHTML=Object.entries(data.branches).map(([branch,skills])=>`<div class="branch"><h3>${branch}</h3>${skills.map(sk=>{let st=status(sk),locked=st==="locked";return `<button class="node ${st} ${locked?'locked':''}" ${locked?'disabled':''} onclick="startSkill('${sk.id}')">${locked?'🔒':st==='green'?'✓':st==='amber'?'◐':st==='red'?'!':'○'} ${sk.name}<small>${locked?'Complete prerequisite first':sk.desc}</small></button>`}).join("")}</div>`).join("");}
+function findSkill(id){return allSkills().find(x=>x.id===id)}
+function defaultQuestions(skill){let generic=[
+["What is the main idea of this topic?",["A key concept","An unrelated detail","A random guess","None of these"],0,"Focus on the central concept in the topic."],
+["Which is the best way to check your understanding?",["Memorise one word","Explain the idea and apply it","Skip examples","Only reread the title"],1,"Being able to explain and apply an idea shows understanding."],
+["If you make a mistake, what should you do?",["Ignore it","Find the reason and practise again","Delete the question","Guess next time"],1,"Identify the misconception, then practise the corrected method."]
+];return [...generic,...generic,...generic,...generic].slice(0,10).map((q,i)=>i%2?[q[0],q[1],q[2],q[3]]:q)}
+function shuffle(a){return [...a].sort(()=>Math.random()-.5)}
+function startSkill(id){currentSkill=findSkill(id);if(!currentSkill)return;let q=currentSkill.qs.length?currentSkill.qs:defaultQuestions(currentSkill);questions=shuffle([...q,...q,...q]).slice(0,10).map(x=>({...x,opts:x[1].map((v,i)=>({v,correct:i===x[2]})).sort(()=>Math.random()-.5)}));answers=Array(questions.length).fill(null);qIndex=0;mode="quiz";showWorkspace("Diagnostic quiz")}
+function showWorkspace(label){document.getElementById("workspace").style.display="block";document.getElementById("workTitle").textContent=currentSkill.name;document.getElementById("modeLabel").textContent=label;document.getElementById("treeScreen").classList.add("hidden");renderQuestion()}
+function renderQuestion(){let body=document.getElementById("workBody");document.getElementById("bar").style.width=((qIndex)/questions.length*100)+"%";let q=questions[qIndex];body.innerHTML=`<div class="muted">${mode==="review"?"Mistake review":"Question"} ${qIndex+1} of ${questions.length}</div><h3 style="margin-top:12px">${q[0]}</h3>${q.opts.map((o,i)=>`<button class="option ${answers[qIndex]===i?'selected':''}" onclick="choose(${i})">${String.fromCharCode(65+i)}. ${o.v}</button>`).join("")}<div class="topline"><button class="secondary" onclick="prevQ()" ${qIndex===0?'disabled':''}>Previous</button><button onclick="nextQ()" ${answers[qIndex]===null?'disabled':''}>${qIndex===questions.length-1?'Finish quiz':'Next'}</button></div>`}
+function choose(i){answers[qIndex]=i;renderQuestion()}
+function prevQ(){if(qIndex>0){qIndex--;renderQuestion()}}
+function nextQ(){if(answers[qIndex]===null)return;if(qIndex<questions.length-1){qIndex++;renderQuestion()}else finishQuiz()}
+function finishQuiz(){let correct=questions.filter((q,i)=>q.opts[answers[i]]?.correct).length,score=Math.round(correct/questions.length*100);state.scores[currentSkill.id]=score;save();let missed=questions.map((q,i)=>({q,answer:answers[i]})).filter(x=>!x.q.opts[x.answer]?.correct);lastMissed=missed.map(x=>({text:x.q[0],options:x.q.opts.map(o=>o.v),correct:x.q.opts.findIndex(o=>o.correct),explanation:x.q[3]}));let band=score>=90?"mastered":score>=60?"review":"lesson";let msg=band==="mastered"?"Excellent. This skill is mastered and the next branch is now unlocked.":band==="review"?"You are close. Review the questions you missed, then retry with a fresh set.":"This topic needs a proper lesson before another attempt.";document.getElementById("bar").style.width="100%";document.getElementById("workBody").innerHTML=`<div class="feedback"><h3>${score}% — ${band==="mastered"?"Mastered":band==="review"?"Review needed":"Lesson required"}</h3>${correct}/${questions.length} correct.<p>${msg}</p></div>${missed.length?`<h3>Questions to work on</h3>${missed.map(x=>`<div class="lesson-step"><b>${x.q[0]}</b><p class="muted">Correct answer: ${x.q.opts.find(o=>o.correct).v}</p><p>${x.q[3]||"Review the key idea and try a similar question."}</p></div>`).join("")}`:""}<div class="topline">${band==="mastered"?'<button onclick="backToTree()">View unlocked branch</button>':band==="review"?'<button onclick="startReview()">Start mistake review</button>':'<button onclick="startLesson()">Start interactive lesson</button>'}<button class="secondary" onclick="backToTree()">Close</button></div>`;renderTree()}
+function startReview(){let pool=lastMissed.length?lastMissed.map(x=>[x.text,x.options,x.correct,x.explanation]):(currentSkill.qs.length?currentSkill.qs:defaultQuestions(currentSkill));let count=Math.max(1,Math.min(10,pool.length));questions=shuffle(pool).slice(0,count).map(q=>({...q,opts:q[1].map((v,i)=>({v,correct:i===q[2]})).sort(()=>Math.random()-.5)}));answers=Array(questions.length).fill(null);qIndex=0;mode="review";showWorkspace("Mistake review · retry")}
+const lessonContent={
+"add1":[["Addition means combining amounts.","For 4 + 3, start at 4 and count on three steps: 5, 6, 7. The answer is 7."],["Use objects or a number line.","Imagine four counters, then add three more. Count all seven counters. Try not to count the first four twice."],["Check using the inverse.","If 4 + 3 = 7, then 7 − 3 = 4. The subtraction check confirms the addition."]],
+"cells":[["Cells are the basic units of living things.","Animal and plant cells both have a nucleus, cytoplasm, cell membrane and mitochondria."],["Plant cells have extra structures.","A cell wall supports the cell. Chloroplasts absorb light for photosynthesis. A permanent vacuole contains cell sap."],["Match structure to function.","The nucleus controls cell activities; the membrane controls movement in and out; mitochondria are where aerobic respiration releases energy."]]
+};
+function startLesson(){mode="lesson";lessonIndex=0;renderLesson()}
+function renderLesson(){let steps=lessonContent[currentSkill.id]||[["Start with the key idea.",currentSkill.desc+" Break the topic into its main parts and learn what each part means."],["Work through an example.","Explain the idea in your own words, then apply it to a simple example."],["Check your understanding.","Summarise the key point without looking, then try the quiz again."]];let step=steps[lessonIndex];document.getElementById("modeLabel").textContent="Interactive lesson";document.getElementById("workBody").innerHTML=`<div class="muted">Lesson step ${lessonIndex+1} of ${steps.length}</div><div class="lesson-step"><h3>${step[0]}</h3><p>${step[1]}</p></div><div class="topline"><button class="secondary" onclick="lessonBack()" ${lessonIndex===0?'disabled':''}>Previous</button><button onclick="lessonNext()">${lessonIndex===steps.length-1?'Retake quiz':'Next lesson step'}</button></div>`;document.getElementById("bar").style.width=((lessonIndex+1)/steps.length*100)+"%"}
+function lessonBack(){if(lessonIndex>0){lessonIndex--;renderLesson()}}
+function lessonNext(){let steps=lessonContent[currentSkill.id]||[1,2,3];if(lessonIndex<steps.length-1){lessonIndex++;renderLesson()}else startSkill(currentSkill.id)}
+function backToTree(){document.getElementById("workspace").style.display="none";document.getElementById("treeScreen").classList.remove("hidden");renderTree();renderDashboard()}
+function resetView(){document.getElementById("dashboard").classList.remove("hidden");document.getElementById("treeScreen").classList.add("hidden");document.getElementById("workspace").style.display="none";renderDashboard()}
+renderDashboard();
+</script></body></html>
