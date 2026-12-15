@@ -114,4 +114,4 @@ function renderTree(){let data=subjects[currentSubject],all=Object.values(data.b
 function renderDashboard(){document.getElementById("subjects").innerHTML=Object.entries(subjects).map(([s,d])=>"<button class='subject' onclick=\"openSubject('"+escapeHTML(s)+"')\"><b>"+escapeHTML(s)+"</b><div class='muted'>"+Object.values(d.branches).flat().length+" skills</div></button>").join("");document.getElementById("overall").textContent=allSkills().filter(x=>bestScore(x.id)>=90).length+" skills mastered"}
 
 renderDashboard();
-</script></body></html>
+</script><script src="question-bank.js"></script></body></html>
