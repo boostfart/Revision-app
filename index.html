@@ -71,6 +71,7 @@ const subjects={
 "History":{desc:"Build knowledge through causes, events and consequences.",branches:{"First World War":[{id:"causesww1",name:"Causes of WW1",desc:"Understand long- and short-term causes.",qs:[]},{id:"trenches",name:"Trench warfare",desc:"Explain conditions and stalemate.",qs:[],requires:"causesww1"},{id:"versailles",name:"Treaty of Versailles",desc:"Explain the terms and consequences.",qs:[],requires:"trenches"}]}},
 "Geography":{desc:"Connect physical and human geography.",branches:{"Urbanisation":[{id:"urban",name:"Urbanisation",desc:"Explain why towns and cities grow.",qs:[]},{id:"megacities",name:"Megacities",desc:"Understand megacities and their challenges.",qs:[],requires:"urban"}],"Development":[{id:"development",name:"Development indicators",desc:"Compare levels of development.",qs:[]},{id:"gap",name:"Development gap",desc:"Explain causes of uneven development.",qs:[],requires:"development"}]}}
 };
+</script><script src="question-bank.js"></script><script>
 ["ICT","French","Music","Drama","Art","DT","PE","RE"].forEach(s=>subjects[s]={desc:"Add your class topics as you build your revision tree.",branches:{"Core skills":[{id:s.toLowerCase()+"1",name:"Topic 1",desc:"Starter skill — customise this topic.",qs:[]},{id:s.toLowerCase()+"2",name:"Topic 2",desc:"Next step in this subject.",qs:[],requires:s.toLowerCase()+"1"}]}});
 const MIN_Q=5,QN=10,KEY="rq-v3";let storageOK=true;
 const $=id=>document.getElementById(id),rnd=(a,b)=>Math.floor(Math.random()*(b-a+1))+a;
@@ -167,4 +168,4 @@ const act={pick:v=>{selected=v;renderTree()},subject:openSubject,skill:startSkil
 document.addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(b&&!b.disabled&&Object.hasOwn(act,b.dataset.a))act[b.dataset.a](b.dataset.v)});
 document.addEventListener("keydown",e=>{if((e.key==="Enter"||e.key===" ")&&e.target.matches&&e.target.matches("[data-a]")&&e.target.tagName==="g"){e.preventDefault();e.target.dispatchEvent(new MouseEvent("click",{bubbles:true}))}});
 renderDashboard();
-</script><script src="question-bank.js"></script></body></html>
+</script></body></html>
