@@ -152,7 +152,8 @@ const counts=Object.fromEntries(Object.entries(banks).map(([s,topics])=>[s,Objec
 if(counts.Maths!==500||counts.Science!==500)throw Error("Count mismatch "+JSON.stringify(counts));
 subjects.Maths.branches["Number foundations"].push({id:"division",name:"Division",desc:"Divide numbers and use inverse operations.",qs:[],requires:"multiply"});
 subjects.Maths.branches["Fractions & measures"].push({id:"ratio",name:"Ratio",desc:"Simplify ratios and compare quantities.",qs:[],requires:"fractions"});
-subjects.Maths.branches["Statistics & probability"] ||= [];\nsubjects.Maths.branches["Statistics & probability"].push({id:"statistics",name:"Statistics",desc:"Calculate averages and interpret data.",qs:[],requires:"percent"});
+subjects.Maths.branches["Statistics & probability"] ||= [];
+subjects.Maths.branches["Statistics & probability"].push({id:"statistics",name:"Statistics",desc:"Calculate averages and interpret data.",qs:[],requires:"percent"});
 subjects.Science.branches.Biology.push({id:"photosynthesis",name:"Photosynthesis",desc:"Explain how plants transfer light energy into chemical energy.",qs:[],requires:"cells"},{id:"ecology",name:"Ecology",desc:"Understand food chains, ecosystems and biodiversity.",qs:[],requires:"organisation"});
 subjects.Science.branches.Physics.push({id:"electricity",name:"Electricity",desc:"Understand current, potential difference and resistance.",qs:[],requires:"energy"},{id:"waves",name:"Waves",desc:"Understand wave properties and behaviour.",qs:[],requires:"energy"});
 const all=Object.values(subjects).flatMap(s=>Object.values(s.branches).flat());
