@@ -5,7 +5,7 @@ function put(s,t,q,a,w,e){const answer=String(a),wrong=[...new Set(w.map(String)
 const fmt=n=>Number.isInteger(n)?String(n):String(Math.round(n*10)/10);
 const wrong=n=>[n+1,n-1,n+2].map(fmt);
 const gcd=(a,b)=>b?gcd(b,a%b):a;
-for(let i=0;i<40;i++){let a=13+(i*17)%67,b=11+(i*23)%59,z=a+b;put("Maths","add1",a+" + "+b+" = ?",z,wrong(z),"Add the two values: "+a+" + "+b+" = "+z+".")}
+for(let i=0;i<40;i++){let a=1+(i*7)%9,b=1+(i*5)%9,z=a+b;put("Maths","add1",a+" + "+b+" = ?",z,wrong(z),"Add the two single-digit numbers: "+a+" + "+b+" = "+z+".")}
 for(let i=0;i<40;i++){let a=28+(i*19)%172,b=17+(i*13)%83,z=a+b;put("Maths","add2",a+" + "+b+" = ?",z,wrong(z),"Add the ones and tens, exchanging into the next column where needed. The total is "+z+".")}
 for(let i=0;i<40;i++){let a=24+(i*17)%76,b=18+(i*29)%82;if(a%10+b%10<10)b+=10-(a%10+b%10);let z=a+b;put("Maths","addcarry",a+" + "+b+" = ?",z,wrong(z),"The ones total is at least ten, so exchange ten ones for one ten. The sum is "+z+".")}
 for(let i=0;i<50;i++){let a=125+(i*31)%575,b=12+(i*19)%100,z=a-b;put("Maths","subtract",a+" − "+b+" = ?",z,wrong(z),"Subtract "+b+" from "+a+". The difference is "+z+".")}
