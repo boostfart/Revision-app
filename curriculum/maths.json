@@ -1,0 +1,3662 @@
+{
+ "subject": "Maths",
+ "curriculum": "England National Curriculum, Years 1-11",
+ "version": "0.1-draft",
+ "status": "awaiting approval - topics only, no questions yet",
+ "tiers": {
+  "all": "Years 1-9 and any GCSE content both tiers share in full",
+  "foundation+higher": "GCSE content assessed on both tiers",
+  "foundation": "GCSE Foundation-only consolidation",
+  "higher": "GCSE Higher-only content"
+ },
+ "branches": [
+  {
+   "name": "Number",
+   "subtopics": [
+    "Place value & counting",
+    "Addition & subtraction",
+    "Multiplication & division",
+    "Factors, multiples & primes",
+    "Fractions",
+    "Decimals",
+    "Percentages",
+    "Powers, roots & standard form",
+    "Accuracy & estimation"
+   ]
+  },
+  {
+   "name": "Algebra",
+   "subtopics": [
+    "Notation & expressions",
+    "Equations & inequalities",
+    "Sequences",
+    "Graphs"
+   ]
+  },
+  {
+   "name": "Ratio, proportion & rates of change",
+   "subtopics": [
+    "Ratio",
+    "Proportion",
+    "Percentage change",
+    "Rates & compound measures"
+   ]
+  },
+  {
+   "name": "Geometry & measures",
+   "subtopics": [
+    "Shapes & solids",
+    "Angles",
+    "Measures",
+    "Perimeter, area & volume",
+    "Position & transformations",
+    "Constructions & loci",
+    "Pythagoras & trigonometry",
+    "Vectors"
+   ]
+  },
+  {
+   "name": "Probability",
+   "subtopics": [
+    "Probability basics",
+    "Combined events"
+   ]
+  },
+  {
+   "name": "Statistics",
+   "subtopics": [
+    "Representing data",
+    "Averages & spread",
+    "Collecting & interpreting data"
+   ]
+  }
+ ],
+ "topics": [
+  {
+   "id": "num_count20",
+   "name": "Counting to 20",
+   "branch": "Number",
+   "subtopic": "Place value & counting",
+   "year": 1,
+   "stage": "KS1",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": []
+  },
+  {
+   "id": "num_count100",
+   "name": "Counting and place value to 100",
+   "branch": "Number",
+   "subtopic": "Place value & counting",
+   "year": 1,
+   "stage": "KS1",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_count20"
+   ]
+  },
+  {
+   "id": "num_compare100",
+   "name": "Comparing and ordering numbers to 100",
+   "branch": "Number",
+   "subtopic": "Place value & counting",
+   "year": 2,
+   "stage": "KS1",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "num_count100"
+   ]
+  },
+  {
+   "id": "num_pv1000",
+   "name": "Place value to 1,000",
+   "branch": "Number",
+   "subtopic": "Place value & counting",
+   "year": 3,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "num_compare100"
+   ]
+  },
+  {
+   "id": "num_numberline",
+   "name": "Number lines and estimating positions",
+   "branch": "Number",
+   "subtopic": "Place value & counting",
+   "year": 3,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_pv1000"
+   ]
+  },
+  {
+   "id": "num_pv10000",
+   "name": "Place value to 10,000",
+   "branch": "Number",
+   "subtopic": "Place value & counting",
+   "year": 4,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "num_pv1000"
+   ]
+  },
+  {
+   "id": "num_neg",
+   "name": "Negative numbers",
+   "branch": "Number",
+   "subtopic": "Place value & counting",
+   "year": 4,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_pv10000"
+   ]
+  },
+  {
+   "id": "num_round10",
+   "name": "Rounding to the nearest 10, 100 and 1,000",
+   "branch": "Number",
+   "subtopic": "Place value & counting",
+   "year": 4,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_pv10000"
+   ]
+  },
+  {
+   "id": "num_roman",
+   "name": "Roman numerals",
+   "branch": "Number",
+   "subtopic": "Place value & counting",
+   "year": 5,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "num_pv1000"
+   ]
+  },
+  {
+   "id": "num_pv1m",
+   "name": "Place value to 1,000,000",
+   "branch": "Number",
+   "subtopic": "Place value & counting",
+   "year": 5,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_pv10000"
+   ]
+  },
+  {
+   "id": "num_pv10m",
+   "name": "Place value to 10,000,000",
+   "branch": "Number",
+   "subtopic": "Place value & counting",
+   "year": 6,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_pv1m"
+   ]
+  },
+  {
+   "id": "add1",
+   "name": "Adding within 10",
+   "branch": "Number",
+   "subtopic": "Addition & subtraction",
+   "year": 1,
+   "stage": "KS1",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "num_count20"
+   ],
+   "legacy": true,
+   "legacyRequires": []
+  },
+  {
+   "id": "num_bonds20",
+   "name": "Number bonds to 20",
+   "branch": "Number",
+   "subtopic": "Addition & subtraction",
+   "year": 1,
+   "stage": "KS1",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "add1"
+   ]
+  },
+  {
+   "id": "num_sub20",
+   "name": "Subtracting within 20",
+   "branch": "Number",
+   "subtopic": "Addition & subtraction",
+   "year": 1,
+   "stage": "KS1",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "add1"
+   ]
+  },
+  {
+   "id": "num_missing",
+   "name": "Missing number problems",
+   "branch": "Number",
+   "subtopic": "Addition & subtraction",
+   "year": 2,
+   "stage": "KS1",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_sub20",
+    "num_bonds20"
+   ]
+  },
+  {
+   "id": "add2",
+   "name": "Two-digit addition",
+   "branch": "Number",
+   "subtopic": "Addition & subtraction",
+   "year": 2,
+   "stage": "KS1",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "add1"
+   ],
+   "legacy": true,
+   "legacyRequires": [
+    "add1"
+   ]
+  },
+  {
+   "id": "num_sub100",
+   "name": "Subtracting two-digit numbers",
+   "branch": "Number",
+   "subtopic": "Addition & subtraction",
+   "year": 2,
+   "stage": "KS1",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_sub20"
+   ]
+  },
+  {
+   "id": "addcarry",
+   "name": "Addition with exchange (carrying)",
+   "branch": "Number",
+   "subtopic": "Addition & subtraction",
+   "year": 3,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "add2"
+   ],
+   "legacy": true,
+   "legacyRequires": [
+    "add2"
+   ]
+  },
+  {
+   "id": "subtract",
+   "name": "Subtraction with three-digit numbers",
+   "branch": "Number",
+   "subtopic": "Addition & subtraction",
+   "year": 3,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_sub100"
+   ],
+   "legacy": true,
+   "legacyRequires": [
+    "add1"
+   ]
+  },
+  {
+   "id": "num_mental",
+   "name": "Mental strategies for addition and subtraction",
+   "branch": "Number",
+   "subtopic": "Addition & subtraction",
+   "year": 3,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "addcarry",
+    "num_sub100"
+   ]
+  },
+  {
+   "id": "num_addsub4",
+   "name": "Adding and subtracting four-digit numbers",
+   "branch": "Number",
+   "subtopic": "Addition & subtraction",
+   "year": 4,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "addcarry",
+    "subtract"
+   ]
+  },
+  {
+   "id": "num_addsub_large",
+   "name": "Adding and subtracting large numbers",
+   "branch": "Number",
+   "subtopic": "Addition & subtraction",
+   "year": 5,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_addsub4",
+    "num_pv1m"
+   ]
+  },
+  {
+   "id": "num_multistep",
+   "name": "Multi-step addition and subtraction problems",
+   "branch": "Number",
+   "subtopic": "Addition & subtraction",
+   "year": 5,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 3,
+   "requires": [
+    "num_addsub_large"
+   ]
+  },
+  {
+   "id": "num_count_multiples",
+   "name": "Counting in 2s, 5s and 10s",
+   "branch": "Number",
+   "subtopic": "Multiplication & division",
+   "year": 1,
+   "stage": "KS1",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "num_count100"
+   ]
+  },
+  {
+   "id": "num_arrays",
+   "name": "Equal groups, arrays and doubling",
+   "branch": "Number",
+   "subtopic": "Multiplication & division",
+   "year": 2,
+   "stage": "KS1",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "num_count_multiples"
+   ]
+  },
+  {
+   "id": "num_tt2510",
+   "name": "Times tables: 2, 5 and 10",
+   "branch": "Number",
+   "subtopic": "Multiplication & division",
+   "year": 2,
+   "stage": "KS1",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "num_arrays"
+   ]
+  },
+  {
+   "id": "num_tt348",
+   "name": "Times tables: 3, 4 and 8",
+   "branch": "Number",
+   "subtopic": "Multiplication & division",
+   "year": 3,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_tt2510"
+   ]
+  },
+  {
+   "id": "num_div_facts",
+   "name": "Division facts and sharing",
+   "branch": "Number",
+   "subtopic": "Multiplication & division",
+   "year": 3,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_tt348"
+   ]
+  },
+  {
+   "id": "multiply",
+   "name": "Times tables up to 12 × 12",
+   "branch": "Number",
+   "subtopic": "Multiplication & division",
+   "year": 4,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_tt348"
+   ],
+   "legacy": true,
+   "legacyRequires": [
+    "add1"
+   ]
+  },
+  {
+   "id": "division",
+   "name": "Division and inverse operations",
+   "branch": "Number",
+   "subtopic": "Multiplication & division",
+   "year": 4,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "multiply",
+    "num_div_facts"
+   ],
+   "legacy": true,
+   "legacyRequires": [
+    "multiply"
+   ]
+  },
+  {
+   "id": "num_mul_2x1",
+   "name": "Multiplying 2- and 3-digit numbers by 1 digit",
+   "branch": "Number",
+   "subtopic": "Multiplication & division",
+   "year": 4,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "multiply"
+   ]
+  },
+  {
+   "id": "num_mult10100",
+   "name": "Multiplying and dividing by 10, 100 and 1,000",
+   "branch": "Number",
+   "subtopic": "Multiplication & division",
+   "year": 5,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "multiply"
+   ]
+  },
+  {
+   "id": "num_long_mult",
+   "name": "Long multiplication",
+   "branch": "Number",
+   "subtopic": "Multiplication & division",
+   "year": 5,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_mul_2x1",
+    "num_mult10100"
+   ]
+  },
+  {
+   "id": "num_short_div",
+   "name": "Short division",
+   "branch": "Number",
+   "subtopic": "Multiplication & division",
+   "year": 5,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "division"
+   ]
+  },
+  {
+   "id": "num_long_div",
+   "name": "Long division",
+   "branch": "Number",
+   "subtopic": "Multiplication & division",
+   "year": 6,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 3,
+   "requires": [
+    "num_short_div",
+    "num_long_mult"
+   ]
+  },
+  {
+   "id": "num_order_ops",
+   "name": "Order of operations",
+   "branch": "Number",
+   "subtopic": "Multiplication & division",
+   "year": 6,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_long_mult",
+    "division"
+   ]
+  },
+  {
+   "id": "num_factors",
+   "name": "Factors and multiples",
+   "branch": "Number",
+   "subtopic": "Factors, multiples & primes",
+   "year": 4,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "multiply"
+   ]
+  },
+  {
+   "id": "num_primes",
+   "name": "Prime numbers",
+   "branch": "Number",
+   "subtopic": "Factors, multiples & primes",
+   "year": 5,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_factors"
+   ]
+  },
+  {
+   "id": "num_squarecube",
+   "name": "Square and cube numbers",
+   "branch": "Number",
+   "subtopic": "Factors, multiples & primes",
+   "year": 5,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_factors"
+   ]
+  },
+  {
+   "id": "num_hcflcm",
+   "name": "Highest common factor and lowest common multiple",
+   "branch": "Number",
+   "subtopic": "Factors, multiples & primes",
+   "year": 7,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_primes"
+   ]
+  },
+  {
+   "id": "num_primefact",
+   "name": "Prime factorisation",
+   "branch": "Number",
+   "subtopic": "Factors, multiples & primes",
+   "year": 7,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_primes"
+   ]
+  },
+  {
+   "id": "num_hcflcm_pf",
+   "name": "HCF and LCM using prime factors",
+   "branch": "Number",
+   "subtopic": "Factors, multiples & primes",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 3,
+   "requires": [
+    "num_hcflcm",
+    "num_primefact"
+   ]
+  },
+  {
+   "id": "num_halves",
+   "name": "Halves and quarters",
+   "branch": "Number",
+   "subtopic": "Fractions",
+   "year": 1,
+   "stage": "KS1",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "num_count20"
+   ]
+  },
+  {
+   "id": "num_frac_basic",
+   "name": "Finding simple fractions of shapes and quantities",
+   "branch": "Number",
+   "subtopic": "Fractions",
+   "year": 2,
+   "stage": "KS1",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "num_halves",
+    "num_arrays"
+   ]
+  },
+  {
+   "id": "num_frac_unit",
+   "name": "Unit and non-unit fractions",
+   "branch": "Number",
+   "subtopic": "Fractions",
+   "year": 3,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_frac_basic",
+    "num_div_facts"
+   ]
+  },
+  {
+   "id": "num_frac_equiv",
+   "name": "Equivalent fractions",
+   "branch": "Number",
+   "subtopic": "Fractions",
+   "year": 3,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_frac_unit"
+   ]
+  },
+  {
+   "id": "fractions",
+   "name": "Fractions of an amount",
+   "branch": "Number",
+   "subtopic": "Fractions",
+   "year": 4,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_frac_unit",
+    "division"
+   ],
+   "legacy": true,
+   "legacyRequires": [
+    "add2"
+   ]
+  },
+  {
+   "id": "num_frac_compare",
+   "name": "Comparing and ordering fractions",
+   "branch": "Number",
+   "subtopic": "Fractions",
+   "year": 4,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_frac_equiv"
+   ]
+  },
+  {
+   "id": "num_frac_addsub_same",
+   "name": "Adding and subtracting fractions with the same denominator",
+   "branch": "Number",
+   "subtopic": "Fractions",
+   "year": 4,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_frac_equiv",
+    "addcarry"
+   ]
+  },
+  {
+   "id": "num_mixed",
+   "name": "Improper fractions and mixed numbers",
+   "branch": "Number",
+   "subtopic": "Fractions",
+   "year": 5,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_frac_addsub_same"
+   ]
+  },
+  {
+   "id": "num_frac_addsub",
+   "name": "Adding and subtracting fractions with different denominators",
+   "branch": "Number",
+   "subtopic": "Fractions",
+   "year": 5,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_frac_addsub_same",
+    "num_factors"
+   ]
+  },
+  {
+   "id": "num_frac_mul",
+   "name": "Multiplying fractions",
+   "branch": "Number",
+   "subtopic": "Fractions",
+   "year": 6,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_mixed"
+   ]
+  },
+  {
+   "id": "num_frac_div",
+   "name": "Dividing fractions",
+   "branch": "Number",
+   "subtopic": "Fractions",
+   "year": 6,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 3,
+   "requires": [
+    "num_frac_mul"
+   ]
+  },
+  {
+   "id": "num_frac_mixed_ops",
+   "name": "Calculating with mixed numbers",
+   "branch": "Number",
+   "subtopic": "Fractions",
+   "year": 7,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 3,
+   "requires": [
+    "num_frac_addsub",
+    "num_frac_mul"
+   ]
+  },
+  {
+   "id": "num_dec_tenths",
+   "name": "Tenths and hundredths as decimals",
+   "branch": "Number",
+   "subtopic": "Decimals",
+   "year": 4,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "num_frac_unit"
+   ]
+  },
+  {
+   "id": "num_dec_pv",
+   "name": "Decimal place value (thousandths)",
+   "branch": "Number",
+   "subtopic": "Decimals",
+   "year": 5,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_dec_tenths"
+   ]
+  },
+  {
+   "id": "num_dec_order",
+   "name": "Comparing, ordering and rounding decimals",
+   "branch": "Number",
+   "subtopic": "Decimals",
+   "year": 5,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_dec_pv",
+    "num_round10"
+   ]
+  },
+  {
+   "id": "num_dec_addsub",
+   "name": "Adding and subtracting decimals",
+   "branch": "Number",
+   "subtopic": "Decimals",
+   "year": 5,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_dec_pv",
+    "num_addsub_large"
+   ]
+  },
+  {
+   "id": "num_dec_mul",
+   "name": "Multiplying decimals",
+   "branch": "Number",
+   "subtopic": "Decimals",
+   "year": 6,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_dec_addsub",
+    "num_long_mult"
+   ]
+  },
+  {
+   "id": "num_dec_div",
+   "name": "Dividing decimals",
+   "branch": "Number",
+   "subtopic": "Decimals",
+   "year": 6,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 3,
+   "requires": [
+    "num_dec_mul",
+    "num_short_div"
+   ]
+  },
+  {
+   "id": "num_fdp",
+   "name": "Fractions, decimals and percentages: equivalences",
+   "branch": "Number",
+   "subtopic": "Decimals",
+   "year": 6,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_dec_pv",
+    "num_frac_equiv",
+    "num_pct_intro"
+   ]
+  },
+  {
+   "id": "num_recur",
+   "name": "Recurring decimals and converting to fractions",
+   "branch": "Number",
+   "subtopic": "Decimals",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "num_fdp",
+    "alg_solve_both"
+   ]
+  },
+  {
+   "id": "num_pct_intro",
+   "name": "Percentages as parts per hundred",
+   "branch": "Number",
+   "subtopic": "Percentages",
+   "year": 5,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "num_frac_equiv",
+    "num_dec_tenths"
+   ]
+  },
+  {
+   "id": "percent",
+   "name": "Percentages of amounts",
+   "branch": "Number",
+   "subtopic": "Percentages",
+   "year": 6,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_fdp"
+   ],
+   "legacy": true,
+   "legacyRequires": [
+    "fractions"
+   ]
+  },
+  {
+   "id": "num_neg_ops",
+   "name": "Calculating with negative numbers",
+   "branch": "Number",
+   "subtopic": "Powers, roots & standard form",
+   "year": 7,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_neg",
+    "num_addsub_large"
+   ]
+  },
+  {
+   "id": "num_squareroot",
+   "name": "Square roots and cube roots",
+   "branch": "Number",
+   "subtopic": "Powers, roots & standard form",
+   "year": 7,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_squarecube"
+   ]
+  },
+  {
+   "id": "num_index_laws",
+   "name": "Index laws with whole-number powers",
+   "branch": "Number",
+   "subtopic": "Powers, roots & standard form",
+   "year": 8,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_squarecube",
+    "num_mult10100"
+   ]
+  },
+  {
+   "id": "num_std_form",
+   "name": "Standard form",
+   "branch": "Number",
+   "subtopic": "Powers, roots & standard form",
+   "year": 9,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_index_laws",
+    "num_dec_mul"
+   ]
+  },
+  {
+   "id": "num_idx_neg",
+   "name": "Negative indices",
+   "branch": "Number",
+   "subtopic": "Powers, roots & standard form",
+   "year": 10,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 2,
+   "requires": [
+    "num_index_laws"
+   ]
+  },
+  {
+   "id": "num_std_calc",
+   "name": "Calculating with standard form",
+   "branch": "Number",
+   "subtopic": "Powers, roots & standard form",
+   "year": 10,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 2,
+   "requires": [
+    "num_std_form",
+    "num_idx_neg"
+   ]
+  },
+  {
+   "id": "num_idx_frac",
+   "name": "Fractional indices",
+   "branch": "Number",
+   "subtopic": "Powers, roots & standard form",
+   "year": 10,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "num_idx_neg",
+    "num_squareroot"
+   ]
+  },
+  {
+   "id": "num_rational",
+   "name": "Rational and irrational numbers",
+   "branch": "Number",
+   "subtopic": "Powers, roots & standard form",
+   "year": 10,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 2,
+   "requires": [
+    "num_squareroot",
+    "num_fdp"
+   ],
+   "checkAgainstSpec": true
+  },
+  {
+   "id": "num_surds",
+   "name": "Simplifying surds",
+   "branch": "Number",
+   "subtopic": "Powers, roots & standard form",
+   "year": 10,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "num_rational"
+   ]
+  },
+  {
+   "id": "num_surds_ops",
+   "name": "Operating with surds and rationalising denominators",
+   "branch": "Number",
+   "subtopic": "Powers, roots & standard form",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "num_surds",
+    "alg_expand2"
+   ]
+  },
+  {
+   "id": "num_round_dp_sf",
+   "name": "Rounding to decimal places and significant figures",
+   "branch": "Number",
+   "subtopic": "Accuracy & estimation",
+   "year": 7,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_dec_order"
+   ]
+  },
+  {
+   "id": "num_estimate",
+   "name": "Estimating calculations",
+   "branch": "Number",
+   "subtopic": "Accuracy & estimation",
+   "year": 8,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_round_dp_sf"
+   ]
+  },
+  {
+   "id": "num_error_int",
+   "name": "Error intervals",
+   "branch": "Number",
+   "subtopic": "Accuracy & estimation",
+   "year": 10,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 2,
+   "requires": [
+    "num_round_dp_sf"
+   ],
+   "checkAgainstSpec": true
+  },
+  {
+   "id": "num_bounds",
+   "name": "Upper and lower bounds in calculations",
+   "branch": "Number",
+   "subtopic": "Accuracy & estimation",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "num_error_int"
+   ]
+  },
+  {
+   "id": "num_calc_skills",
+   "name": "Calculator skills (fractions, powers, brackets)",
+   "branch": "Number",
+   "subtopic": "Accuracy & estimation",
+   "year": 10,
+   "stage": "KS4",
+   "tier": "foundation",
+   "difficulty": 1,
+   "requires": [
+    "num_order_ops",
+    "num_frac_mul"
+   ]
+  },
+  {
+   "id": "alg_formula_words",
+   "name": "Simple formulae in words",
+   "branch": "Algebra",
+   "subtopic": "Notation & expressions",
+   "year": 6,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "num_order_ops"
+   ]
+  },
+  {
+   "id": "alg_unknowns",
+   "name": "Two unknowns: pairs that satisfy an equation",
+   "branch": "Algebra",
+   "subtopic": "Notation & expressions",
+   "year": 6,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 3,
+   "requires": [
+    "alg_formula_words"
+   ]
+  },
+  {
+   "id": "alg_notation",
+   "name": "Algebraic notation and using letters",
+   "branch": "Algebra",
+   "subtopic": "Notation & expressions",
+   "year": 7,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "alg_formula_words"
+   ]
+  },
+  {
+   "id": "alg_simplify",
+   "name": "Collecting like terms",
+   "branch": "Algebra",
+   "subtopic": "Notation & expressions",
+   "year": 7,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "alg_notation"
+   ]
+  },
+  {
+   "id": "alg_subs",
+   "name": "Substituting into expressions and formulae",
+   "branch": "Algebra",
+   "subtopic": "Notation & expressions",
+   "year": 7,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "alg_notation",
+    "num_neg_ops"
+   ]
+  },
+  {
+   "id": "alg_expand",
+   "name": "Expanding single brackets",
+   "branch": "Algebra",
+   "subtopic": "Notation & expressions",
+   "year": 8,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "alg_simplify"
+   ]
+  },
+  {
+   "id": "alg_factor",
+   "name": "Factorising into a single bracket",
+   "branch": "Algebra",
+   "subtopic": "Notation & expressions",
+   "year": 8,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "alg_expand",
+    "num_hcflcm"
+   ]
+  },
+  {
+   "id": "alg_powers",
+   "name": "Simplifying algebraic expressions with powers",
+   "branch": "Algebra",
+   "subtopic": "Notation & expressions",
+   "year": 8,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "alg_simplify",
+    "num_index_laws"
+   ]
+  },
+  {
+   "id": "alg_expand2",
+   "name": "Expanding double brackets",
+   "branch": "Algebra",
+   "subtopic": "Notation & expressions",
+   "year": 9,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "alg_expand"
+   ]
+  },
+  {
+   "id": "alg_formula_rearr",
+   "name": "Changing the subject (simple formulae)",
+   "branch": "Algebra",
+   "subtopic": "Notation & expressions",
+   "year": 9,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "alg_subs",
+    "algebra"
+   ]
+  },
+  {
+   "id": "alg_factor_quad",
+   "name": "Factorising quadratics (x² + bx + c)",
+   "branch": "Algebra",
+   "subtopic": "Notation & expressions",
+   "year": 10,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 2,
+   "requires": [
+    "alg_expand2",
+    "alg_factor"
+   ]
+  },
+  {
+   "id": "alg_dos",
+   "name": "Difference of two squares",
+   "branch": "Algebra",
+   "subtopic": "Notation & expressions",
+   "year": 10,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "alg_factor_quad"
+   ],
+   "checkAgainstSpec": true
+  },
+  {
+   "id": "alg_func_notation",
+   "name": "Function notation",
+   "branch": "Algebra",
+   "subtopic": "Notation & expressions",
+   "year": 10,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 2,
+   "requires": [
+    "alg_subs"
+   ]
+  },
+  {
+   "id": "alg_factor_quad_a",
+   "name": "Factorising quadratics (ax² + bx + c)",
+   "branch": "Algebra",
+   "subtopic": "Notation & expressions",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "alg_factor_quad"
+   ]
+  },
+  {
+   "id": "alg_frac_simplify",
+   "name": "Simplifying algebraic fractions",
+   "branch": "Algebra",
+   "subtopic": "Notation & expressions",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "alg_factor_quad"
+   ]
+  },
+  {
+   "id": "alg_frac_ops",
+   "name": "Operations with algebraic fractions",
+   "branch": "Algebra",
+   "subtopic": "Notation & expressions",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "alg_frac_simplify"
+   ]
+  },
+  {
+   "id": "alg_proof",
+   "name": "Algebraic proof",
+   "branch": "Algebra",
+   "subtopic": "Notation & expressions",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 3,
+   "requires": [
+    "alg_factor_quad",
+    "num_factors"
+   ],
+   "checkAgainstSpec": true
+  },
+  {
+   "id": "alg_func_composite",
+   "name": "Composite functions",
+   "branch": "Algebra",
+   "subtopic": "Notation & expressions",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "alg_func_notation"
+   ]
+  },
+  {
+   "id": "alg_func_inverse",
+   "name": "Inverse functions",
+   "branch": "Algebra",
+   "subtopic": "Notation & expressions",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "alg_func_notation"
+   ]
+  },
+  {
+   "id": "alg_rearr_hard",
+   "name": "Changing the subject (subject appears twice, powers and roots)",
+   "branch": "Algebra",
+   "subtopic": "Notation & expressions",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "alg_formula_rearr",
+    "alg_factor"
+   ]
+  },
+  {
+   "id": "alg_solve_one",
+   "name": "Solving one-step equations",
+   "branch": "Algebra",
+   "subtopic": "Equations & inequalities",
+   "year": 7,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "alg_notation"
+   ]
+  },
+  {
+   "id": "algebra",
+   "name": "Solving two-step equations",
+   "branch": "Algebra",
+   "subtopic": "Equations & inequalities",
+   "year": 8,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "alg_solve_one"
+   ],
+   "legacy": true,
+   "legacyRequires": [
+    "multiply"
+   ]
+  },
+  {
+   "id": "alg_solve_brackets",
+   "name": "Equations with brackets",
+   "branch": "Algebra",
+   "subtopic": "Equations & inequalities",
+   "year": 8,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "algebra",
+    "alg_expand"
+   ]
+  },
+  {
+   "id": "alg_solve_both",
+   "name": "Equations with unknowns on both sides",
+   "branch": "Algebra",
+   "subtopic": "Equations & inequalities",
+   "year": 8,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 3,
+   "requires": [
+    "alg_solve_brackets"
+   ]
+  },
+  {
+   "id": "alg_form_eq",
+   "name": "Forming and solving equations from problems",
+   "branch": "Algebra",
+   "subtopic": "Equations & inequalities",
+   "year": 9,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "alg_solve_both"
+   ]
+  },
+  {
+   "id": "alg_ineq",
+   "name": "Solving linear inequalities",
+   "branch": "Algebra",
+   "subtopic": "Equations & inequalities",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 2,
+   "requires": [
+    "alg_solve_both"
+   ]
+  },
+  {
+   "id": "alg_simul",
+   "name": "Simultaneous linear equations",
+   "branch": "Algebra",
+   "subtopic": "Equations & inequalities",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 3,
+   "requires": [
+    "alg_form_eq"
+   ],
+   "checkAgainstSpec": true
+  },
+  {
+   "id": "alg_quad_fact",
+   "name": "Solving quadratics by factorising",
+   "branch": "Algebra",
+   "subtopic": "Equations & inequalities",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 3,
+   "requires": [
+    "alg_factor_quad",
+    "alg_solve_both"
+   ],
+   "checkAgainstSpec": true
+  },
+  {
+   "id": "alg_quad_formula",
+   "name": "Solving quadratics with the formula",
+   "branch": "Algebra",
+   "subtopic": "Equations & inequalities",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "alg_quad_fact"
+   ]
+  },
+  {
+   "id": "alg_complete_sq",
+   "name": "Completing the square",
+   "branch": "Algebra",
+   "subtopic": "Equations & inequalities",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "alg_quad_fact"
+   ]
+  },
+  {
+   "id": "alg_simul_quad",
+   "name": "Simultaneous equations: linear and quadratic",
+   "branch": "Algebra",
+   "subtopic": "Equations & inequalities",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "alg_simul",
+    "alg_quad_fact"
+   ]
+  },
+  {
+   "id": "alg_ineq_quad",
+   "name": "Quadratic inequalities",
+   "branch": "Algebra",
+   "subtopic": "Equations & inequalities",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "alg_ineq",
+    "alg_quad_fact"
+   ]
+  },
+  {
+   "id": "alg_ineq_region",
+   "name": "Graphical inequalities (shading regions)",
+   "branch": "Algebra",
+   "subtopic": "Equations & inequalities",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "alg_ineq",
+    "alg_straight"
+   ],
+   "checkAgainstSpec": true
+  },
+  {
+   "id": "alg_iterate",
+   "name": "Iterative methods and estimating roots",
+   "branch": "Algebra",
+   "subtopic": "Equations & inequalities",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "alg_graph_solve"
+   ]
+  },
+  {
+   "id": "alg_seq_cont",
+   "name": "Continuing number sequences",
+   "branch": "Algebra",
+   "subtopic": "Sequences",
+   "year": 3,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "add2"
+   ]
+  },
+  {
+   "id": "alg_seq_rule",
+   "name": "Describing and extending linear sequences",
+   "branch": "Algebra",
+   "subtopic": "Sequences",
+   "year": 6,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "alg_seq_cont",
+    "alg_formula_words"
+   ]
+  },
+  {
+   "id": "alg_nth",
+   "name": "nth term of a linear sequence",
+   "branch": "Algebra",
+   "subtopic": "Sequences",
+   "year": 8,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "alg_seq_rule",
+    "alg_notation"
+   ]
+  },
+  {
+   "id": "alg_seq_special",
+   "name": "Special sequences (squares, triangular, Fibonacci)",
+   "branch": "Algebra",
+   "subtopic": "Sequences",
+   "year": 9,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "alg_nth",
+    "num_squarecube"
+   ]
+  },
+  {
+   "id": "alg_seq_geo",
+   "name": "Geometric sequences",
+   "branch": "Algebra",
+   "subtopic": "Sequences",
+   "year": 10,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 2,
+   "requires": [
+    "alg_seq_special"
+   ],
+   "checkAgainstSpec": true
+  },
+  {
+   "id": "alg_seq_quad",
+   "name": "nth term of a quadratic sequence",
+   "branch": "Algebra",
+   "subtopic": "Sequences",
+   "year": 10,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "alg_nth",
+    "alg_seq_special"
+   ]
+  },
+  {
+   "id": "alg_plot",
+   "name": "Plotting linear graphs from tables of values",
+   "branch": "Algebra",
+   "subtopic": "Graphs",
+   "year": 8,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_coords4",
+    "alg_subs"
+   ]
+  },
+  {
+   "id": "alg_straight",
+   "name": "Gradient and y = mx + c",
+   "branch": "Algebra",
+   "subtopic": "Graphs",
+   "year": 9,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "alg_plot",
+    "alg_solve_one"
+   ]
+  },
+  {
+   "id": "alg_real_graphs",
+   "name": "Interpreting real-life graphs",
+   "branch": "Algebra",
+   "subtopic": "Graphs",
+   "year": 9,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "alg_plot"
+   ]
+  },
+  {
+   "id": "alg_conversion_graphs",
+   "name": "Conversion graphs",
+   "branch": "Algebra",
+   "subtopic": "Graphs",
+   "year": 10,
+   "stage": "KS4",
+   "tier": "foundation",
+   "difficulty": 1,
+   "requires": [
+    "alg_real_graphs"
+   ]
+  },
+  {
+   "id": "alg_parallel",
+   "name": "Equations of parallel lines",
+   "branch": "Algebra",
+   "subtopic": "Graphs",
+   "year": 10,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 3,
+   "requires": [
+    "alg_straight"
+   ],
+   "checkAgainstSpec": true
+  },
+  {
+   "id": "alg_midpoint",
+   "name": "Midpoint and length of a line segment",
+   "branch": "Algebra",
+   "subtopic": "Graphs",
+   "year": 10,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 2,
+   "requires": [
+    "alg_straight",
+    "geo_pythag"
+   ],
+   "checkAgainstSpec": true
+  },
+  {
+   "id": "alg_quad_graph",
+   "name": "Quadratic graphs",
+   "branch": "Algebra",
+   "subtopic": "Graphs",
+   "year": 10,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 3,
+   "requires": [
+    "alg_plot",
+    "alg_expand2"
+   ]
+  },
+  {
+   "id": "alg_graph_types",
+   "name": "Cubic, reciprocal and exponential graphs",
+   "branch": "Algebra",
+   "subtopic": "Graphs",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 3,
+   "requires": [
+    "alg_quad_graph"
+   ],
+   "checkAgainstSpec": true
+  },
+  {
+   "id": "alg_graph_solve",
+   "name": "Solving equations graphically",
+   "branch": "Algebra",
+   "subtopic": "Graphs",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 3,
+   "requires": [
+    "alg_quad_graph"
+   ]
+  },
+  {
+   "id": "alg_perp",
+   "name": "Perpendicular lines",
+   "branch": "Algebra",
+   "subtopic": "Graphs",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "alg_parallel"
+   ]
+  },
+  {
+   "id": "alg_graph_transform",
+   "name": "Transformations of graphs",
+   "branch": "Algebra",
+   "subtopic": "Graphs",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "alg_graph_types",
+    "alg_func_notation"
+   ]
+  },
+  {
+   "id": "alg_trig_graphs",
+   "name": "Graphs of sine, cosine and tangent",
+   "branch": "Algebra",
+   "subtopic": "Graphs",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "geo_trig_basic",
+    "alg_graph_types"
+   ]
+  },
+  {
+   "id": "alg_circle_eq",
+   "name": "Equation of a circle and tangents",
+   "branch": "Algebra",
+   "subtopic": "Graphs",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "alg_perp",
+    "geo_pythag"
+   ]
+  },
+  {
+   "id": "rat_intro",
+   "name": "Introduction to ratio and relative sizes",
+   "branch": "Ratio, proportion & rates of change",
+   "subtopic": "Ratio",
+   "year": 6,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "num_frac_equiv",
+    "multiply"
+   ]
+  },
+  {
+   "id": "ratio",
+   "name": "Simplifying ratios",
+   "branch": "Ratio, proportion & rates of change",
+   "subtopic": "Ratio",
+   "year": 7,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "rat_intro",
+    "num_hcflcm"
+   ],
+   "legacy": true,
+   "legacyRequires": [
+    "fractions"
+   ]
+  },
+  {
+   "id": "rat_share",
+   "name": "Sharing in a given ratio",
+   "branch": "Ratio, proportion & rates of change",
+   "subtopic": "Ratio",
+   "year": 7,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "ratio"
+   ]
+  },
+  {
+   "id": "rat_scale",
+   "name": "Scale drawings and maps",
+   "branch": "Ratio, proportion & rates of change",
+   "subtopic": "Ratio",
+   "year": 7,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "ratio",
+    "geo_convert"
+   ]
+  },
+  {
+   "id": "rat_ratio_frac",
+   "name": "Linking ratio and fractions",
+   "branch": "Ratio, proportion & rates of change",
+   "subtopic": "Ratio",
+   "year": 8,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "rat_share",
+    "num_frac_mul"
+   ]
+  },
+  {
+   "id": "rat_ratio_alg",
+   "name": "Ratio problems using algebra",
+   "branch": "Ratio, proportion & rates of change",
+   "subtopic": "Ratio",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "rat_share",
+    "alg_solve_brackets"
+   ]
+  },
+  {
+   "id": "rat_unitary",
+   "name": "Unitary method and best buys",
+   "branch": "Ratio, proportion & rates of change",
+   "subtopic": "Proportion",
+   "year": 7,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "ratio",
+    "num_dec_div"
+   ]
+  },
+  {
+   "id": "rat_direct",
+   "name": "Direct proportion",
+   "branch": "Ratio, proportion & rates of change",
+   "subtopic": "Proportion",
+   "year": 8,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "rat_unitary"
+   ]
+  },
+  {
+   "id": "rat_inverse",
+   "name": "Inverse proportion",
+   "branch": "Ratio, proportion & rates of change",
+   "subtopic": "Proportion",
+   "year": 9,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 3,
+   "requires": [
+    "rat_direct"
+   ]
+  },
+  {
+   "id": "rat_money_probs",
+   "name": "Multi-step money and best-value problems",
+   "branch": "Ratio, proportion & rates of change",
+   "subtopic": "Proportion",
+   "year": 10,
+   "stage": "KS4",
+   "tier": "foundation",
+   "difficulty": 2,
+   "requires": [
+    "rat_unitary",
+    "geo_money"
+   ]
+  },
+  {
+   "id": "rat_prop_eq",
+   "name": "Proportion as equations (y ∝ x, x², 1/x)",
+   "branch": "Ratio, proportion & rates of change",
+   "subtopic": "Proportion",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "rat_inverse",
+    "alg_graph_types"
+   ]
+  },
+  {
+   "id": "rat_pct_ex",
+   "name": "Expressing one quantity as a percentage of another",
+   "branch": "Ratio, proportion & rates of change",
+   "subtopic": "Percentage change",
+   "year": 7,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "percent"
+   ]
+  },
+  {
+   "id": "rat_pct_ch",
+   "name": "Percentage increase and decrease",
+   "branch": "Ratio, proportion & rates of change",
+   "subtopic": "Percentage change",
+   "year": 8,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "percent",
+    "rat_pct_ex"
+   ]
+  },
+  {
+   "id": "rat_simple_int",
+   "name": "Simple interest",
+   "branch": "Ratio, proportion & rates of change",
+   "subtopic": "Percentage change",
+   "year": 9,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "rat_pct_ch"
+   ]
+  },
+  {
+   "id": "rat_compound_int",
+   "name": "Repeated percentage change and compound interest",
+   "branch": "Ratio, proportion & rates of change",
+   "subtopic": "Percentage change",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 2,
+   "requires": [
+    "rat_pct_ch"
+   ]
+  },
+  {
+   "id": "rat_reverse",
+   "name": "Reverse percentages",
+   "branch": "Ratio, proportion & rates of change",
+   "subtopic": "Percentage change",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 3,
+   "requires": [
+    "rat_pct_ch",
+    "algebra"
+   ]
+  },
+  {
+   "id": "rat_growth",
+   "name": "Exponential growth and decay",
+   "branch": "Ratio, proportion & rates of change",
+   "subtopic": "Percentage change",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "rat_compound_int",
+    "alg_graph_types"
+   ]
+  },
+  {
+   "id": "rat_speed",
+   "name": "Speed, distance and time",
+   "branch": "Ratio, proportion & rates of change",
+   "subtopic": "Rates & compound measures",
+   "year": 8,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "rat_unitary",
+    "geo_time24"
+   ]
+  },
+  {
+   "id": "rat_dist_graph",
+   "name": "Distance–time graphs",
+   "branch": "Ratio, proportion & rates of change",
+   "subtopic": "Rates & compound measures",
+   "year": 9,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "rat_speed",
+    "alg_plot"
+   ]
+  },
+  {
+   "id": "rat_density",
+   "name": "Density and pressure",
+   "branch": "Ratio, proportion & rates of change",
+   "subtopic": "Rates & compound measures",
+   "year": 10,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 2,
+   "requires": [
+    "rat_speed",
+    "geo_vol_prism"
+   ]
+  },
+  {
+   "id": "rat_gradient",
+   "name": "Gradient as a rate of change",
+   "branch": "Ratio, proportion & rates of change",
+   "subtopic": "Rates & compound measures",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 3,
+   "requires": [
+    "alg_straight",
+    "rat_dist_graph"
+   ]
+  },
+  {
+   "id": "rat_vel_time",
+   "name": "Velocity–time graphs and acceleration",
+   "branch": "Ratio, proportion & rates of change",
+   "subtopic": "Rates & compound measures",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 3,
+   "requires": [
+    "rat_gradient"
+   ],
+   "checkAgainstSpec": true
+  },
+  {
+   "id": "rat_curve_grad",
+   "name": "Gradient of a curve and area under a graph (estimates)",
+   "branch": "Ratio, proportion & rates of change",
+   "subtopic": "Rates & compound measures",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "rat_gradient",
+    "alg_quad_graph"
+   ]
+  },
+  {
+   "id": "geo_shapes2d",
+   "name": "Recognising 2-D shapes",
+   "branch": "Geometry & measures",
+   "subtopic": "Shapes & solids",
+   "year": 1,
+   "stage": "KS1",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "num_count20"
+   ]
+  },
+  {
+   "id": "geo_shapes3d",
+   "name": "Recognising 3-D shapes",
+   "branch": "Geometry & measures",
+   "subtopic": "Shapes & solids",
+   "year": 2,
+   "stage": "KS1",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "geo_shapes2d"
+   ]
+  },
+  {
+   "id": "geo_props2d",
+   "name": "Sides and vertices of 2-D shapes",
+   "branch": "Geometry & measures",
+   "subtopic": "Shapes & solids",
+   "year": 2,
+   "stage": "KS1",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "geo_shapes2d"
+   ]
+  },
+  {
+   "id": "geo_symmetry",
+   "name": "Lines of symmetry",
+   "branch": "Geometry & measures",
+   "subtopic": "Shapes & solids",
+   "year": 4,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_props2d"
+   ]
+  },
+  {
+   "id": "geo_quad_types",
+   "name": "Types of triangles and quadrilaterals",
+   "branch": "Geometry & measures",
+   "subtopic": "Shapes & solids",
+   "year": 4,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_props2d"
+   ]
+  },
+  {
+   "id": "geo_polygons",
+   "name": "Regular and irregular polygons",
+   "branch": "Geometry & measures",
+   "subtopic": "Shapes & solids",
+   "year": 5,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_quad_types"
+   ]
+  },
+  {
+   "id": "geo_circle_parts",
+   "name": "Parts of a circle",
+   "branch": "Geometry & measures",
+   "subtopic": "Shapes & solids",
+   "year": 6,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "geo_props2d"
+   ]
+  },
+  {
+   "id": "geo_nets",
+   "name": "3-D shapes and nets",
+   "branch": "Geometry & measures",
+   "subtopic": "Shapes & solids",
+   "year": 6,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_shapes3d",
+    "geo_polygons"
+   ]
+  },
+  {
+   "id": "geo_plans",
+   "name": "Plans and elevations",
+   "branch": "Geometry & measures",
+   "subtopic": "Shapes & solids",
+   "year": 9,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_nets"
+   ]
+  },
+  {
+   "id": "geo_similar",
+   "name": "Similar shapes and scale factors",
+   "branch": "Geometry & measures",
+   "subtopic": "Shapes & solids",
+   "year": 9,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "rat_scale",
+    "geo_polygons"
+   ]
+  },
+  {
+   "id": "geo_congruent",
+   "name": "Congruent triangles",
+   "branch": "Geometry & measures",
+   "subtopic": "Shapes & solids",
+   "year": 9,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_constr_basic",
+    "geo_angles_triangle"
+   ]
+  },
+  {
+   "id": "geo_cong_proof",
+   "name": "Geometric proof using congruence",
+   "branch": "Geometry & measures",
+   "subtopic": "Shapes & solids",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "geo_congruent",
+    "geo_angles_parallel"
+   ]
+  },
+  {
+   "id": "geo_sim_area_vol",
+   "name": "Areas and volumes of similar shapes",
+   "branch": "Geometry & measures",
+   "subtopic": "Shapes & solids",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "geo_similar",
+    "geo_vol_prism"
+   ]
+  },
+  {
+   "id": "geo_turns",
+   "name": "Turns and right angles",
+   "branch": "Geometry & measures",
+   "subtopic": "Angles",
+   "year": 1,
+   "stage": "KS1",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "geo_shapes2d"
+   ]
+  },
+  {
+   "id": "geo_angle_types",
+   "name": "Acute, obtuse, right and reflex angles",
+   "branch": "Geometry & measures",
+   "subtopic": "Angles",
+   "year": 3,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "geo_turns"
+   ]
+  },
+  {
+   "id": "geo_angle_measure",
+   "name": "Measuring and drawing angles",
+   "branch": "Geometry & measures",
+   "subtopic": "Angles",
+   "year": 5,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_angle_types"
+   ]
+  },
+  {
+   "id": "geo_angles_line",
+   "name": "Angles on a line and around a point",
+   "branch": "Geometry & measures",
+   "subtopic": "Angles",
+   "year": 5,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_angle_measure"
+   ]
+  },
+  {
+   "id": "geo_angles_triangle",
+   "name": "Angles in triangles and quadrilaterals",
+   "branch": "Geometry & measures",
+   "subtopic": "Angles",
+   "year": 6,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_angles_line",
+    "geo_quad_types"
+   ]
+  },
+  {
+   "id": "geo_angles_parallel",
+   "name": "Angles in parallel lines",
+   "branch": "Geometry & measures",
+   "subtopic": "Angles",
+   "year": 8,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_angles_triangle"
+   ]
+  },
+  {
+   "id": "geo_angles_polygon",
+   "name": "Interior and exterior angles of polygons",
+   "branch": "Geometry & measures",
+   "subtopic": "Angles",
+   "year": 8,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 3,
+   "requires": [
+    "geo_angles_triangle",
+    "geo_polygons"
+   ]
+  },
+  {
+   "id": "geo_bearings",
+   "name": "Bearings",
+   "branch": "Geometry & measures",
+   "subtopic": "Angles",
+   "year": 10,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 2,
+   "requires": [
+    "geo_angles_parallel"
+   ]
+  },
+  {
+   "id": "geo_circle_thm1",
+   "name": "Circle theorems: centre, semicircle, same segment",
+   "branch": "Geometry & measures",
+   "subtopic": "Angles",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "geo_angles_parallel",
+    "geo_circle_parts"
+   ]
+  },
+  {
+   "id": "geo_circle_thm2",
+   "name": "Circle theorems: cyclic quadrilaterals, tangents, alternate segment",
+   "branch": "Geometry & measures",
+   "subtopic": "Angles",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "geo_circle_thm1"
+   ]
+  },
+  {
+   "id": "geo_compare",
+   "name": "Comparing length, mass and capacity",
+   "branch": "Geometry & measures",
+   "subtopic": "Measures",
+   "year": 1,
+   "stage": "KS1",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "num_count20"
+   ]
+  },
+  {
+   "id": "geo_time1",
+   "name": "Telling the time (o'clock and half past)",
+   "branch": "Geometry & measures",
+   "subtopic": "Measures",
+   "year": 1,
+   "stage": "KS1",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "num_count20"
+   ]
+  },
+  {
+   "id": "geo_time5",
+   "name": "Telling the time to 5 minutes",
+   "branch": "Geometry & measures",
+   "subtopic": "Measures",
+   "year": 2,
+   "stage": "KS1",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "geo_time1",
+    "num_tt2510"
+   ]
+  },
+  {
+   "id": "geo_money",
+   "name": "Money: coins, notes and change",
+   "branch": "Geometry & measures",
+   "subtopic": "Measures",
+   "year": 2,
+   "stage": "KS1",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "add2",
+    "num_count_multiples"
+   ]
+  },
+  {
+   "id": "geo_measure_scales",
+   "name": "Measuring and reading scales",
+   "branch": "Geometry & measures",
+   "subtopic": "Measures",
+   "year": 3,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "geo_compare",
+    "num_pv1000"
+   ]
+  },
+  {
+   "id": "geo_time24",
+   "name": "24-hour clock and time problems",
+   "branch": "Geometry & measures",
+   "subtopic": "Measures",
+   "year": 4,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_time5",
+    "addcarry"
+   ]
+  },
+  {
+   "id": "geo_convert",
+   "name": "Converting metric units",
+   "branch": "Geometry & measures",
+   "subtopic": "Measures",
+   "year": 4,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "multiply",
+    "geo_measure_scales"
+   ]
+  },
+  {
+   "id": "geo_imperial",
+   "name": "Metric and imperial units",
+   "branch": "Geometry & measures",
+   "subtopic": "Measures",
+   "year": 6,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_convert",
+    "num_dec_mul"
+   ]
+  },
+  {
+   "id": "geo_perimeter",
+   "name": "Perimeter",
+   "branch": "Geometry & measures",
+   "subtopic": "Perimeter, area & volume",
+   "year": 3,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_measure_scales",
+    "addcarry"
+   ]
+  },
+  {
+   "id": "geo_area_rect",
+   "name": "Area of rectangles",
+   "branch": "Geometry & measures",
+   "subtopic": "Perimeter, area & volume",
+   "year": 4,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_perimeter",
+    "multiply"
+   ]
+  },
+  {
+   "id": "geo_area_rectilinear",
+   "name": "Area of compound rectilinear shapes",
+   "branch": "Geometry & measures",
+   "subtopic": "Perimeter, area & volume",
+   "year": 5,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_area_rect"
+   ]
+  },
+  {
+   "id": "geo_vol_cuboid",
+   "name": "Volume of cuboids",
+   "branch": "Geometry & measures",
+   "subtopic": "Perimeter, area & volume",
+   "year": 5,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_area_rect"
+   ]
+  },
+  {
+   "id": "geo_area_tri_para",
+   "name": "Area of triangles and parallelograms",
+   "branch": "Geometry & measures",
+   "subtopic": "Perimeter, area & volume",
+   "year": 6,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_area_rect",
+    "division"
+   ]
+  },
+  {
+   "id": "geo_area_trap",
+   "name": "Area of trapeziums",
+   "branch": "Geometry & measures",
+   "subtopic": "Perimeter, area & volume",
+   "year": 8,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_area_tri_para"
+   ]
+  },
+  {
+   "id": "circles",
+   "name": "Circumference and area of circles",
+   "branch": "Geometry & measures",
+   "subtopic": "Perimeter, area & volume",
+   "year": 8,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_circle_parts",
+    "alg_subs"
+   ],
+   "legacy": true,
+   "legacyRequires": [
+    "fractions"
+   ]
+  },
+  {
+   "id": "geo_vol_prism",
+   "name": "Volume of prisms",
+   "branch": "Geometry & measures",
+   "subtopic": "Perimeter, area & volume",
+   "year": 8,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_vol_cuboid",
+    "geo_area_tri_para"
+   ]
+  },
+  {
+   "id": "geo_vol_cyl",
+   "name": "Volume of cylinders",
+   "branch": "Geometry & measures",
+   "subtopic": "Perimeter, area & volume",
+   "year": 9,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_vol_prism",
+    "circles"
+   ]
+  },
+  {
+   "id": "geo_surface_area",
+   "name": "Surface area of cuboids and prisms",
+   "branch": "Geometry & measures",
+   "subtopic": "Perimeter, area & volume",
+   "year": 9,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_nets",
+    "geo_area_tri_para"
+   ]
+  },
+  {
+   "id": "geo_sa_cyl",
+   "name": "Surface area of cylinders",
+   "branch": "Geometry & measures",
+   "subtopic": "Perimeter, area & volume",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 2,
+   "requires": [
+    "geo_surface_area",
+    "circles"
+   ]
+  },
+  {
+   "id": "geo_arc_sector",
+   "name": "Arc length and sector area",
+   "branch": "Geometry & measures",
+   "subtopic": "Perimeter, area & volume",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 3,
+   "requires": [
+    "circles",
+    "num_frac_mul"
+   ],
+   "checkAgainstSpec": true
+  },
+  {
+   "id": "geo_mensuration_probs",
+   "name": "Perimeter, area and volume problems",
+   "branch": "Geometry & measures",
+   "subtopic": "Perimeter, area & volume",
+   "year": 10,
+   "stage": "KS4",
+   "tier": "foundation",
+   "difficulty": 2,
+   "requires": [
+    "geo_vol_prism",
+    "geo_area_trap"
+   ]
+  },
+  {
+   "id": "geo_pyr_cone_sph",
+   "name": "Volume and surface area of pyramids, cones and spheres",
+   "branch": "Geometry & measures",
+   "subtopic": "Perimeter, area & volume",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "geo_vol_cyl",
+    "geo_sa_cyl",
+    "geo_pythag"
+   ],
+   "checkAgainstSpec": true
+  },
+  {
+   "id": "geo_compound_solids",
+   "name": "Compound solids and frustums",
+   "branch": "Geometry & measures",
+   "subtopic": "Perimeter, area & volume",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "geo_pyr_cone_sph"
+   ]
+  },
+  {
+   "id": "geo_position",
+   "name": "Position and direction",
+   "branch": "Geometry & measures",
+   "subtopic": "Position & transformations",
+   "year": 2,
+   "stage": "KS1",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "geo_turns"
+   ]
+  },
+  {
+   "id": "geo_coords1",
+   "name": "Coordinates in the first quadrant",
+   "branch": "Geometry & measures",
+   "subtopic": "Position & transformations",
+   "year": 4,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "geo_position"
+   ]
+  },
+  {
+   "id": "geo_trans_ks2",
+   "name": "Translating and reflecting shapes in the first quadrant",
+   "branch": "Geometry & measures",
+   "subtopic": "Position & transformations",
+   "year": 5,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_coords1",
+    "geo_symmetry"
+   ]
+  },
+  {
+   "id": "geo_coords4",
+   "name": "Four-quadrant coordinates",
+   "branch": "Geometry & measures",
+   "subtopic": "Position & transformations",
+   "year": 6,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_coords1",
+    "num_neg"
+   ]
+  },
+  {
+   "id": "geo_reflect",
+   "name": "Reflection",
+   "branch": "Geometry & measures",
+   "subtopic": "Position & transformations",
+   "year": 7,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_coords4",
+    "geo_trans_ks2"
+   ]
+  },
+  {
+   "id": "geo_translate",
+   "name": "Translation",
+   "branch": "Geometry & measures",
+   "subtopic": "Position & transformations",
+   "year": 7,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_coords4",
+    "geo_trans_ks2"
+   ]
+  },
+  {
+   "id": "geo_rotate",
+   "name": "Rotation",
+   "branch": "Geometry & measures",
+   "subtopic": "Position & transformations",
+   "year": 8,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_reflect"
+   ]
+  },
+  {
+   "id": "geo_enlarge",
+   "name": "Enlargement (positive scale factors)",
+   "branch": "Geometry & measures",
+   "subtopic": "Position & transformations",
+   "year": 8,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_coords4",
+    "rat_scale"
+   ]
+  },
+  {
+   "id": "geo_enlarge_frac",
+   "name": "Fractional scale factors",
+   "branch": "Geometry & measures",
+   "subtopic": "Position & transformations",
+   "year": 10,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 2,
+   "requires": [
+    "geo_enlarge",
+    "num_frac_mul"
+   ],
+   "checkAgainstSpec": true
+  },
+  {
+   "id": "geo_combined",
+   "name": "Combined and described transformations",
+   "branch": "Geometry & measures",
+   "subtopic": "Position & transformations",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 2,
+   "requires": [
+    "geo_rotate",
+    "geo_translate",
+    "geo_enlarge"
+   ]
+  },
+  {
+   "id": "geo_enlarge_neg",
+   "name": "Negative scale factors",
+   "branch": "Geometry & measures",
+   "subtopic": "Position & transformations",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "geo_enlarge_frac"
+   ],
+   "checkAgainstSpec": true
+  },
+  {
+   "id": "geo_constr_basic",
+   "name": "Drawing lines and triangles accurately",
+   "branch": "Geometry & measures",
+   "subtopic": "Constructions & loci",
+   "year": 7,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_angle_measure",
+    "geo_angles_triangle"
+   ]
+  },
+  {
+   "id": "geo_constr_compass",
+   "name": "Constructions: bisectors and perpendiculars",
+   "branch": "Geometry & measures",
+   "subtopic": "Constructions & loci",
+   "year": 8,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "geo_constr_basic"
+   ]
+  },
+  {
+   "id": "geo_loci",
+   "name": "Loci",
+   "branch": "Geometry & measures",
+   "subtopic": "Constructions & loci",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 3,
+   "requires": [
+    "geo_constr_compass"
+   ]
+  },
+  {
+   "id": "geo_pythag",
+   "name": "Pythagoras' theorem",
+   "branch": "Geometry & measures",
+   "subtopic": "Pythagoras & trigonometry",
+   "year": 9,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "num_squareroot",
+    "geo_angles_triangle"
+   ]
+  },
+  {
+   "id": "geo_trig_basic",
+   "name": "Right-angled trigonometry (sin, cos, tan)",
+   "branch": "Geometry & measures",
+   "subtopic": "Pythagoras & trigonometry",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 3,
+   "requires": [
+    "geo_pythag",
+    "geo_similar"
+   ]
+  },
+  {
+   "id": "geo_trig_exact",
+   "name": "Exact trigonometric values",
+   "branch": "Geometry & measures",
+   "subtopic": "Pythagoras & trigonometry",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 2,
+   "requires": [
+    "geo_trig_basic",
+    "num_surds"
+   ],
+   "checkAgainstSpec": true
+  },
+  {
+   "id": "geo_pythag_3d",
+   "name": "Pythagoras in 3-D",
+   "branch": "Geometry & measures",
+   "subtopic": "Pythagoras & trigonometry",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "geo_pythag"
+   ]
+  },
+  {
+   "id": "geo_trig_rules",
+   "name": "Sine and cosine rules",
+   "branch": "Geometry & measures",
+   "subtopic": "Pythagoras & trigonometry",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "geo_trig_basic"
+   ]
+  },
+  {
+   "id": "geo_trig_area",
+   "name": "Area of a triangle using ½ab sin C",
+   "branch": "Geometry & measures",
+   "subtopic": "Pythagoras & trigonometry",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "geo_trig_rules"
+   ],
+   "checkAgainstSpec": true
+  },
+  {
+   "id": "geo_trig_3d",
+   "name": "Trigonometry in 3-D",
+   "branch": "Geometry & measures",
+   "subtopic": "Pythagoras & trigonometry",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "geo_trig_rules",
+    "geo_pythag_3d"
+   ]
+  },
+  {
+   "id": "geo_vec_col",
+   "name": "Column vectors and vector arithmetic",
+   "branch": "Geometry & measures",
+   "subtopic": "Vectors",
+   "year": 10,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 2,
+   "requires": [
+    "geo_translate"
+   ],
+   "checkAgainstSpec": true
+  },
+  {
+   "id": "geo_vec_geom",
+   "name": "Vector geometry and proof",
+   "branch": "Geometry & measures",
+   "subtopic": "Vectors",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "geo_vec_col",
+    "geo_congruent"
+   ]
+  },
+  {
+   "id": "pro_lang",
+   "name": "Probability language: likely, unlikely, certain, impossible",
+   "branch": "Probability",
+   "subtopic": "Probability basics",
+   "year": 5,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "num_frac_unit"
+   ]
+  },
+  {
+   "id": "pro_scale",
+   "name": "The probability scale from 0 to 1",
+   "branch": "Probability",
+   "subtopic": "Probability basics",
+   "year": 7,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "pro_lang",
+    "num_fdp"
+   ]
+  },
+  {
+   "id": "pro_single",
+   "name": "Probability of single events",
+   "branch": "Probability",
+   "subtopic": "Probability basics",
+   "year": 7,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "pro_scale"
+   ]
+  },
+  {
+   "id": "pro_not",
+   "name": "Mutually exclusive events and P(not A)",
+   "branch": "Probability",
+   "subtopic": "Probability basics",
+   "year": 8,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "pro_single"
+   ]
+  },
+  {
+   "id": "pro_sample",
+   "name": "Listing outcomes and sample spaces",
+   "branch": "Probability",
+   "subtopic": "Probability basics",
+   "year": 8,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "pro_single"
+   ]
+  },
+  {
+   "id": "pro_exp",
+   "name": "Relative frequency and expected outcomes",
+   "branch": "Probability",
+   "subtopic": "Probability basics",
+   "year": 8,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "pro_single"
+   ]
+  },
+  {
+   "id": "pro_venn",
+   "name": "Venn diagrams",
+   "branch": "Probability",
+   "subtopic": "Combined events",
+   "year": 9,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "pro_not",
+    "pro_sample"
+   ]
+  },
+  {
+   "id": "pro_sets",
+   "name": "Set notation and probability from Venn diagrams",
+   "branch": "Probability",
+   "subtopic": "Combined events",
+   "year": 10,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 2,
+   "requires": [
+    "pro_venn"
+   ]
+  },
+  {
+   "id": "pro_indep",
+   "name": "Independent events and the product rule",
+   "branch": "Probability",
+   "subtopic": "Combined events",
+   "year": 10,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 3,
+   "requires": [
+    "pro_not",
+    "num_frac_mul"
+   ]
+  },
+  {
+   "id": "pro_tree",
+   "name": "Tree diagrams",
+   "branch": "Probability",
+   "subtopic": "Combined events",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 3,
+   "requires": [
+    "pro_indep"
+   ]
+  },
+  {
+   "id": "pro_freq_tree",
+   "name": "Frequency trees",
+   "branch": "Probability",
+   "subtopic": "Combined events",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 2,
+   "requires": [
+    "pro_exp",
+    "rat_share"
+   ],
+   "checkAgainstSpec": true
+  },
+  {
+   "id": "pro_cond",
+   "name": "Conditional probability",
+   "branch": "Probability",
+   "subtopic": "Combined events",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "pro_tree"
+   ]
+  },
+  {
+   "id": "pro_cond_venn",
+   "name": "Conditional probability with Venn diagrams and tables",
+   "branch": "Probability",
+   "subtopic": "Combined events",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "pro_cond",
+    "pro_sets"
+   ]
+  },
+  {
+   "id": "sta_tally",
+   "name": "Tally charts and pictograms",
+   "branch": "Statistics",
+   "subtopic": "Representing data",
+   "year": 2,
+   "stage": "KS1",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "num_tt2510"
+   ]
+  },
+  {
+   "id": "sta_bar",
+   "name": "Bar charts and block diagrams",
+   "branch": "Statistics",
+   "subtopic": "Representing data",
+   "year": 3,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "sta_tally",
+    "geo_measure_scales"
+   ]
+  },
+  {
+   "id": "sta_tables",
+   "name": "Reading tables and timetables",
+   "branch": "Statistics",
+   "subtopic": "Representing data",
+   "year": 4,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "sta_bar",
+    "geo_time24"
+   ]
+  },
+  {
+   "id": "sta_line",
+   "name": "Line graphs",
+   "branch": "Statistics",
+   "subtopic": "Representing data",
+   "year": 5,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "sta_bar",
+    "geo_coords1"
+   ]
+  },
+  {
+   "id": "sta_pie_read",
+   "name": "Reading pie charts",
+   "branch": "Statistics",
+   "subtopic": "Representing data",
+   "year": 6,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "sta_line",
+    "num_fdp",
+    "geo_angle_measure"
+   ]
+  },
+  {
+   "id": "sta_two_way",
+   "name": "Two-way tables",
+   "branch": "Statistics",
+   "subtopic": "Representing data",
+   "year": 8,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "sta_tables"
+   ]
+  },
+  {
+   "id": "sta_pie_draw",
+   "name": "Drawing pie charts",
+   "branch": "Statistics",
+   "subtopic": "Representing data",
+   "year": 8,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "sta_pie_read"
+   ]
+  },
+  {
+   "id": "sta_stem",
+   "name": "Stem-and-leaf diagrams",
+   "branch": "Statistics",
+   "subtopic": "Representing data",
+   "year": 9,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "sta_grouped"
+   ]
+  },
+  {
+   "id": "sta_scatter",
+   "name": "Scatter graphs and correlation",
+   "branch": "Statistics",
+   "subtopic": "Representing data",
+   "year": 9,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "sta_line",
+    "geo_coords4"
+   ]
+  },
+  {
+   "id": "sta_freq_poly",
+   "name": "Frequency polygons",
+   "branch": "Statistics",
+   "subtopic": "Representing data",
+   "year": 10,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 2,
+   "requires": [
+    "sta_grouped",
+    "geo_coords4"
+   ]
+  },
+  {
+   "id": "sta_time_series",
+   "name": "Time series graphs",
+   "branch": "Statistics",
+   "subtopic": "Representing data",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 2,
+   "requires": [
+    "sta_line"
+   ],
+   "checkAgainstSpec": true
+  },
+  {
+   "id": "sta_cumfreq",
+   "name": "Cumulative frequency graphs",
+   "branch": "Statistics",
+   "subtopic": "Representing data",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "sta_grouped",
+    "sta_freq_poly"
+   ]
+  },
+  {
+   "id": "sta_boxplot",
+   "name": "Box plots and quartiles",
+   "branch": "Statistics",
+   "subtopic": "Representing data",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "sta_cumfreq"
+   ]
+  },
+  {
+   "id": "sta_hist",
+   "name": "Histograms with unequal class widths",
+   "branch": "Statistics",
+   "subtopic": "Representing data",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "sta_freq_poly",
+    "rat_density"
+   ]
+  },
+  {
+   "id": "sta_mean",
+   "name": "Calculating the mean",
+   "branch": "Statistics",
+   "subtopic": "Averages & spread",
+   "year": 6,
+   "stage": "KS2",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "division",
+    "num_addsub_large"
+   ]
+  },
+  {
+   "id": "statistics",
+   "name": "Mean, median, mode and range",
+   "branch": "Statistics",
+   "subtopic": "Averages & spread",
+   "year": 7,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "sta_mean"
+   ],
+   "legacy": true,
+   "legacyRequires": [
+    "percent"
+   ]
+  },
+  {
+   "id": "sta_grouped",
+   "name": "Grouped data and frequency tables",
+   "branch": "Statistics",
+   "subtopic": "Averages & spread",
+   "year": 8,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "statistics"
+   ]
+  },
+  {
+   "id": "sta_mean_freq",
+   "name": "Averages from frequency tables",
+   "branch": "Statistics",
+   "subtopic": "Averages & spread",
+   "year": 9,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 2,
+   "requires": [
+    "sta_grouped"
+   ]
+  },
+  {
+   "id": "sta_compare",
+   "name": "Comparing distributions (average and spread)",
+   "branch": "Statistics",
+   "subtopic": "Averages & spread",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 2,
+   "requires": [
+    "sta_mean_freq"
+   ]
+  },
+  {
+   "id": "sta_moving",
+   "name": "Moving averages",
+   "branch": "Statistics",
+   "subtopic": "Averages & spread",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "sta_time_series"
+   ],
+   "checkAgainstSpec": true
+  },
+  {
+   "id": "sta_collect",
+   "name": "Collecting data and questionnaires",
+   "branch": "Statistics",
+   "subtopic": "Collecting & interpreting data",
+   "year": 8,
+   "stage": "KS3",
+   "tier": "all",
+   "difficulty": 1,
+   "requires": [
+    "statistics"
+   ]
+  },
+  {
+   "id": "sta_line_best",
+   "name": "Lines of best fit and predictions",
+   "branch": "Statistics",
+   "subtopic": "Collecting & interpreting data",
+   "year": 10,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 2,
+   "requires": [
+    "sta_scatter"
+   ],
+   "checkAgainstSpec": true
+  },
+  {
+   "id": "sta_sampling",
+   "name": "Sampling methods and bias",
+   "branch": "Statistics",
+   "subtopic": "Collecting & interpreting data",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "foundation+higher",
+   "difficulty": 2,
+   "requires": [
+    "sta_collect"
+   ]
+  },
+  {
+   "id": "sta_capture",
+   "name": "Capture–recapture",
+   "branch": "Statistics",
+   "subtopic": "Collecting & interpreting data",
+   "year": 11,
+   "stage": "KS4",
+   "tier": "higher",
+   "difficulty": 3,
+   "requires": [
+    "rat_direct",
+    "sta_sampling"
+   ]
+  }
+ ]
+}
